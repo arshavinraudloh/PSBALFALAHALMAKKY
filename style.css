@@ -1396,3 +1396,9 @@ tbody tr:hover {
         font-size: 25px;
     }
 }
+
+/* Menghilangkan bagian Program Pilihan */
+.program-column > .section-heading,
+.program-column > .program-grid {
+    display: none !important;
+}
